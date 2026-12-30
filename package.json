@@ -11,7 +11,8 @@
     "godot:export": "bun scripts/export-godot.ts",
     "godot:check": "bun scripts/export-godot.ts --check",
     "godot:smoke": "${GODOT_BIN:-godot} --headless --path godot/densen-app res://scenes/check.tscn",
-    "godot:screenshot": "${GODOT_BIN:-godot} --path godot/densen-app --rendering-driver opengl3 res://scenes/screenshot.tscn -- $PWD/godot/screenshots/course-list.png"
+    "godot:screenshot": "${GODOT_BIN:-godot} --path godot/densen-app --rendering-driver opengl3 res://scenes/screenshot.tscn -- $PWD/godot/screenshots/course-list.png",
+    "godot:zip": "cd godot/densen-app && rm -f ../densen-app.zip && zip -r -X ../densen-app.zip . -x '*.import'"
   },
   "dependencies": {
     "convex": "^1.19.0",

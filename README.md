@@ -26,7 +26,11 @@ The app data is also projected to plain JSON for Godot 4. See
 ```bash
 bun run godot:export   # write godot/densen-app/data/*.json from src/
 bun run godot:check    # exit 1 when the data files are out of date
+bun run godot:zip      # rebuild godot/densen-app.zip for the Godot phone editor
 ```
+
+On a phone, download [godot/densen-app.zip](./godot/densen-app.zip) and
+import that zip in Godot. Do not use the GitHub "Download ZIP" button.
 
 ## Bilingual
 

@@ -15,6 +15,23 @@ here, and a Godot autoload loads that JSON.
 | `scenes/check.tscn`, `scripts/check.gd` | Smoke check: runs the demo scene and verifies the courses loaded from JSON. |
 | `scenes/screenshot.tscn`, `scripts/screenshot.gd` | Saves a PNG of the demo scene. |
 
+## Open on a phone (Godot Android editor)
+
+The Godot editor on a phone can import a `.zip` file, but not a GitHub folder.
+Download `godot/densen-app.zip` from the repo, then in Godot choose
+**Import** and pick that zip file. The zip has `project.godot` at its top
+level, so Godot finds it right away.
+
+Do not pick the repo zip from GitHub (the "Code → Download ZIP" button).
+That zip has no `project.godot` at its top level, and Godot shows: *please
+choose a project.godot, a directory with one, or a .zip file*.
+
+Rebuild `godot/densen-app.zip` after you change this folder:
+
+```bash
+bun run godot:zip
+```
+
 ## Regenerate the data
 
 From the repo root:
