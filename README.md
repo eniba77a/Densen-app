@@ -31,6 +31,8 @@ bun run godot:zip      # rebuild godot/densen-app.zip for the Godot phone editor
 
 On a phone, download [godot/densen-app.zip](./godot/densen-app.zip) and
 import that zip in Godot. Do not use the GitHub "Download ZIP" button.
+To build an Android APK, see
+[godot/densen-app/ANDROID.md](./godot/densen-app/ANDROID.md).
 
 ## Bilingual
 

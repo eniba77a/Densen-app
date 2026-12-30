@@ -9,6 +9,7 @@ here, and a Godot autoload loads that JSON.
 | Path | What it is |
 | --- | --- |
 | `project.godot` | Godot 4 project. Open this folder in the Godot project manager. |
+| `export_presets.cfg` | `Android` export preset (APK, arm64-v8a). See `ANDROID.md`. |
 | `autoload/densen_projection.gd` | `DensenProjection` singleton. Loads every JSON file once. |
 | `data/*.json` | Generated data. Do not edit by hand. |
 | `scenes/main.tscn`, `scripts/main.gd` | Small demo scene that lists the courses. |
@@ -56,6 +57,10 @@ bun run godot:screenshot   # save godot/screenshots/course-list.png (needs a dis
 The check prints `GODOT CHECK: PASS — demo scene loaded 8 courses from JSON`
 and exits 0. It exits 1 and prints the reason when a JSON file is missing or a
 course row is missing.
+
+## Export an Android APK
+
+To build an APK and open it on your phone, follow [ANDROID.md](./ANDROID.md).
 
 ## Data files
 
