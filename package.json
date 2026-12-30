@@ -9,7 +9,9 @@
     "preview": "vite preview --host 0.0.0.0 --port ${PORT:-5173}",
     "test": "vitest run",
     "godot:export": "bun scripts/export-godot.ts",
-    "godot:check": "bun scripts/export-godot.ts --check"
+    "godot:check": "bun scripts/export-godot.ts --check",
+    "godot:smoke": "${GODOT_BIN:-godot} --headless --path godot/densen-app res://scenes/check.tscn",
+    "godot:screenshot": "${GODOT_BIN:-godot} --path godot/densen-app --rendering-driver opengl3 res://scenes/screenshot.tscn -- $PWD/godot/screenshots/course-list.png"
   },
   "dependencies": {
     "convex": "^1.19.0",

@@ -12,6 +12,8 @@ here, and a Godot autoload loads that JSON.
 | `autoload/densen_projection.gd` | `DensenProjection` singleton. Loads every JSON file once. |
 | `data/*.json` | Generated data. Do not edit by hand. |
 | `scenes/main.tscn`, `scripts/main.gd` | Small demo scene that lists the courses. |
+| `scenes/check.tscn`, `scripts/check.gd` | Smoke check: runs the demo scene and verifies the courses loaded from JSON. |
+| `scenes/screenshot.tscn`, `scripts/screenshot.gd` | Saves a PNG of the demo scene. |
 
 ## Regenerate the data
 
@@ -24,6 +26,19 @@ bun run godot:check    # exit 1 when the data files are out of date
 
 Run `godot:export` after you change catalog, content or translation data in
 `src/`.
+
+## Run and check
+
+Set `GODOT_BIN` to your Godot 4 binary, or use `godot` from PATH.
+
+```bash
+bun run godot:smoke        # headless: run the demo scene and check the JSON data
+bun run godot:screenshot   # save godot/screenshots/course-list.png (needs a display)
+```
+
+The check prints `GODOT CHECK: PASS — demo scene loaded 8 courses from JSON`
+and exits 0. It exits 1 and prints the reason when a JSON file is missing or a
+course row is missing.
 
 ## Data files
 
