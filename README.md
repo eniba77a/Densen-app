@@ -18,6 +18,16 @@ bun run dev      # dev server on 0.0.0.0:5173
 bun run build    # production build to dist/
 ```
 
+## Godot 4 projection
+
+The app data is also projected to plain JSON for Godot 4. See
+[godot/densen-app/README.md](./godot/densen-app/README.md).
+
+```bash
+bun run godot:export   # write godot/densen-app/data/*.json from src/
+bun run godot:check    # exit 1 when the data files are out of date
+```
+
 ## Bilingual
 
 Full English 🇬🇧 / Albanian 🇦🇱 dictionaries (`src/i18n.ts`). Switch from **Profile → Settings → Language**; the choice persists.

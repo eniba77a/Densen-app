@@ -1,0 +1,19 @@
+; Engine configuration file.
+; Densen Academy — Godot 4 projection of the Densen app.
+; Open this folder in Godot 4 (Project Manager -> Import -> project.godot).
+
+config_version=5
+
+[application]
+
+config/name="Densen Projection"
+run/main_scene="res://scenes/main.tscn"
+
+[autoload]
+
+DensenProjection="*res://autoload/densen_projection.gd"
+
+[display]
+
+window/size/viewport_width=720
+window/size/viewport_height=1280

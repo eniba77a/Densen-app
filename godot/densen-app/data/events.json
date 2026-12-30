@@ -1,0 +1,67 @@
+[
+  {
+    "id": "e1",
+    "type": "Festival",
+    "title": "DenFest '26",
+    "date": "Nov 14–16",
+    "time": "All weekend",
+    "location": "Tirana, Albania",
+    "hostId": "u_sara",
+    "participants": 8400,
+    "cover": "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=640&q=75&auto=format&fit=crop",
+    "desc": "The biggest Densen gathering of the year: three days of battles, workshops, showcases and open cyphers.",
+    "spotsLeft": 320
+  },
+  {
+    "id": "e2",
+    "type": "Workshop",
+    "title": "Commercial Choreo Lab",
+    "date": "Sep 26",
+    "time": "18:00",
+    "location": "Berlin, DE",
+    "hostId": "u_sara",
+    "participants": 240,
+    "cover": "https://images.unsplash.com/photo-1508807526345-15e9b5f4eaff?w=640&q=75&auto=format&fit=crop",
+    "desc": "Learn a full routine in one evening. Filmed on the spot — leave with your own video.",
+    "spotsLeft": 18
+  },
+  {
+    "id": "e3",
+    "type": "Competition",
+    "title": "Balkan All-Styles Battle",
+    "date": "Oct 4",
+    "time": "16:00",
+    "location": "Prishtinë, XK",
+    "hostId": "u_luca",
+    "participants": 480,
+    "cover": "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=640&q=75&auto=format&fit=crop",
+    "desc": "1v1 all styles, judged by foundation. Qualifier for the DenFest main battle.",
+    "spotsLeft": 64
+  },
+  {
+    "id": "e4",
+    "type": "Masterclass",
+    "title": "Contemporary: The Emotional Line",
+    "date": "Oct 11",
+    "time": "19:00",
+    "location": "Online",
+    "online": true,
+    "hostId": "u_maria",
+    "participants": 1200,
+    "cover": "https://images.unsplash.com/photo-1518609878373-06d740f60d8b?w=640&q=75&auto=format&fit=crop",
+    "desc": "A two-hour deep dive into phrasing, breath and emotional storytelling on camera."
+  },
+  {
+    "id": "e5",
+    "type": "Audition",
+    "title": "Golden Hour — New Members",
+    "date": "Oct 18",
+    "time": "11:00",
+    "location": "Athens, GR",
+    "hostId": "u_maria",
+    "participants": 150,
+    "cover": "https://images.unsplash.com/photo-1508700929628-666bc8bd84ea?w=640&q=75&auto=format&fit=crop",
+    "desc": "Open audition for Golden Hour contemporary crew. Prepare one minute of solo material.",
+    "spotsLeft": 30
+  }
+]

@@ -1,0 +1,62 @@
+# Densen — Godot 4 projection
+
+This folder lets the Densen app data run inside **Godot 4**. The React app in
+`src/` stays the source of truth. A script projects its data into plain JSON
+here, and a Godot autoload loads that JSON.
+
+## Files
+
+| Path | What it is |
+| --- | --- |
+| `project.godot` | Godot 4 project. Open this folder in the Godot project manager. |
+| `autoload/densen_projection.gd` | `DensenProjection` singleton. Loads every JSON file once. |
+| `data/*.json` | Generated data. Do not edit by hand. |
+| `scenes/main.tscn`, `scripts/main.gd` | Small demo scene that lists the courses. |
+
+## Regenerate the data
+
+From the repo root:
+
+```bash
+bun run godot:export   # write godot/densen-app/data/*.json from src/
+bun run godot:check    # exit 1 when the data files are out of date
+```
+
+Run `godot:export` after you change catalog, content or translation data in
+`src/`.
+
+## Data files
+
+| File | Contents |
+| --- | --- |
+| `manifest.json` | Schema version and file list. Read this first. |
+| `users.json` | `users` array and `me`. |
+| `courses.json` | Courses with lessons, `minutes` and `pricing`. |
+| `posts.json`, `challenges.json`, `events.json`, `live_classes.json` | Feed and event data. |
+| `teams.json`, `audio.json`, `achievements.json`, `hashtags.json` | Extra catalog data. |
+| `leaderboards.json` | Leaderboards for 6 categories × 3 periods. |
+| `i18n.json` | English and Albanian dictionaries plus language list. |
+| `rules.json` | Playback speeds, learn categories, content types, pricing, free track. |
+| `media.json` | Image, video and avatar URL registry. |
+| `progress.json` | Initial completed lessons and recent lessons. |
+
+## Use it in GDScript
+
+The autoload is available in every scene:
+
+```gdscript
+var course: Dictionary = DensenProjection.course_by_id("c_hiphop1")
+print(course["title"], " — ", DensenProjection.course_minutes(course), " min")
+print(DensenProjection.t("nav.learn", "sq"))
+print(DensenProjection.user_by_id("u_sara")["name"])
+```
+
+Helpers: `user_by_id`, `course_by_id`, `lesson_by_id`, `audio_by_id`,
+`course_minutes`, `t(key, lang, vars)`, `bi(value, lang)`, `reload()`.
+
+## Limits
+
+The projection carries data and constants only. App logic that lives in
+`src/lib` / `convex` (safety scanners, session rules, feed ranking) is not
+ported. Write the Godot version of that logic in GDScript or call the Convex
+backend over HTTP.

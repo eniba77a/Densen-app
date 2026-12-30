@@ -1,0 +1,32 @@
+{
+  "completedLessons": [
+    "l_b1",
+    "l_b2",
+    "l_h1",
+    "l_h2",
+    "l_h3",
+    "l_c1"
+  ],
+  "recentlyWatched": [
+    {
+      "courseId": "c_hiphop1",
+      "lessonId": "l_h3",
+      "at": "Today"
+    },
+    {
+      "courseId": "c_begin1",
+      "lessonId": "l_b2",
+      "at": "Yesterday"
+    },
+    {
+      "courseId": "c_commercial1",
+      "lessonId": "l_c1",
+      "at": "2 days ago"
+    },
+    {
+      "courseId": "c_latin1",
+      "lessonId": "l_l1",
+      "at": "3 days ago"
+    }
+  ]
+}

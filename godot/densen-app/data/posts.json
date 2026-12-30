@@ -1,0 +1,252 @@
+[
+  {
+    "id": "p1",
+    "userId": "u_sara",
+    "video": "https://videos.pexels.com/video-files/2795409/2795409-hd_1080_1920_25fps.mp4",
+    "cover": "https://images.unsplash.com/photo-1535525153412-5a42439a210d?w=640&q=75&auto=format&fit=crop",
+    "style": "Hip Hop",
+    "caption": "8-count groove after class today 🎧 feel the bounce, forget the steps",
+    "hashtags": [
+      "#hiphop",
+      "#groove",
+      "#densen"
+    ],
+    "audioId": "a1",
+    "likes": 8420,
+    "shares": 310,
+    "views": 128000,
+    "choreoBy": "u_sara",
+    "lessonRef": "c_hiphop1",
+    "comments": [
+      {
+        "id": "cm1",
+        "userId": "u_jona",
+        "text": "the bounce is INSANE 🔥",
+        "time": "2h",
+        "likes": 84
+      },
+      {
+        "id": "cm2",
+        "userId": "u_luan",
+        "text": "groove tutorial when? 👀",
+        "time": "1h",
+        "likes": 41
+      },
+      {
+        "id": "cm3",
+        "userId": "u_elsa",
+        "text": "this flow is buttery",
+        "time": "45m",
+        "likes": 12
+      }
+    ]
+  },
+  {
+    "id": "p2",
+    "userId": "u_jona",
+    "video": "https://videos.pexels.com/video-files/3209828/3209828-hd_1920_1080_25fps.mp4",
+    "cover": "https://images.unsplash.com/photo-1508807526345-15e9b5f4eaff?w=640&q=75&auto=format&fit=crop",
+    "style": "Commercial",
+    "caption": "finished week 3 of Stage Ready!! swipe up to learn it too 💫",
+    "hashtags": [
+      "#commercial",
+      "#stageready",
+      "#teamurbanpulse"
+    ],
+    "audioId": "a2",
+    "likes": 2140,
+    "shares": 96,
+    "views": 34200,
+    "duetOf": "p1",
+    "choreoBy": "u_sara",
+    "lessonRef": "c_commercial1",
+    "comments": [
+      {
+        "id": "cm4",
+        "userId": "u_sara",
+        "text": "so proud of this growth 😭",
+        "time": "3h",
+        "likes": 210
+      },
+      {
+        "id": "cm5",
+        "userId": "u_noa",
+        "text": "teach me teach me 🙌",
+        "time": "2h",
+        "likes": 18
+      }
+    ]
+  },
+  {
+    "id": "p3",
+    "userId": "u_maria",
+    "video": "https://videos.pexels.com/video-files/3195394/3195394-hd_1920_1080_25fps.mp4",
+    "cover": "https://images.unsplash.com/photo-1518609878373-06d740f60d8b?w=640&q=75&auto=format&fit=crop",
+    "style": "Contemporary",
+    "caption": "breath is the metronome. floorwork phrase from this week's lab.",
+    "hashtags": [
+      "#contemporary",
+      "#floorwork",
+      "#motion"
+    ],
+    "audioId": "a4",
+    "likes": 5310,
+    "shares": 240,
+    "views": 87600,
+    "choreoBy": "u_maria",
+    "lessonRef": "c_contemp1",
+    "comments": [
+      {
+        "id": "cm6",
+        "userId": "u_elsa",
+        "text": "watching on repeat, the exhale on the fall 😮‍💨",
+        "time": "5h",
+        "likes": 77
+      }
+    ]
+  },
+  {
+    "id": "p4",
+    "userId": "u_luca",
+    "video": "https://videos.pexels.com/video-files/4114797/4114797-hd_1280_720_25fps.mp4",
+    "cover": "https://images.unsplash.com/photo-1543487945-139a97f387d5?w=640&q=75&auto=format&fit=crop",
+    "style": "Latin",
+    "caption": "salsa footwork drill — no partner needed, just timing 👟",
+    "hashtags": [
+      "#salsa",
+      "#footwork",
+      "#latin"
+    ],
+    "audioId": "a3",
+    "likes": 1890,
+    "shares": 64,
+    "views": 22400,
+    "lessonRef": "c_latin1",
+    "comments": [
+      {
+        "id": "cm7",
+        "userId": "u_denisa",
+        "text": "that weight transfer though 👏",
+        "time": "8h",
+        "likes": 39
+      }
+    ]
+  },
+  {
+    "id": "p5",
+    "userId": "u_maya",
+    "video": "https://videos.pexels.com/video-files/2785536/2785536-hd_1080_1920_25fps.mp4",
+    "cover": "https://images.unsplash.com/photo-1508807526345-15e9b5f4eaff?w=640&q=75&auto=format&fit=crop",
+    "style": "Commercial",
+    "caption": "heels class能量 → 'Slow Burn' audio is trending, go use it 🔥",
+    "hashtags": [
+      "#heels",
+      "#commercial",
+      "#trending"
+    ],
+    "audioId": "a4",
+    "likes": 6720,
+    "shares": 402,
+    "views": 143000,
+    "lessonRef": "c_commercial1",
+    "comments": [
+      {
+        "id": "cm8",
+        "userId": "u_sara",
+        "text": "queen behavior 👑",
+        "time": "1d",
+        "likes": 156
+      },
+      {
+        "id": "cm9",
+        "userId": "u_kejsi",
+        "text": "the control!! how",
+        "time": "22h",
+        "likes": 61
+      }
+    ]
+  },
+  {
+    "id": "p6",
+    "userId": "u_noa",
+    "video": "https://videos.pexels.com/video-files/2795409/2795409-hd_1080_1920_25fps.mp4",
+    "cover": "https://images.unsplash.com/photo-1516131206008-dd041a9764fd?w=640&q=75&auto=format&fit=crop",
+    "style": "Kids",
+    "caption": "my first routine!!! mom filmed it 🥹 #kidshiphop",
+    "hashtags": [
+      "#kids",
+      "#hiphop",
+      "#firstroutine"
+    ],
+    "audioId": "a3",
+    "likes": 980,
+    "shares": 41,
+    "views": 12100,
+    "lessonRef": "c_kids1",
+    "comments": [
+      {
+        "id": "cm10",
+        "userId": "u_jona",
+        "text": "future champion right here 🏆",
+        "time": "4h",
+        "likes": 88
+      }
+    ]
+  },
+  {
+    "id": "p7",
+    "userId": "u_alex",
+    "video": "https://videos.pexels.com/video-files/3209828/3209828-hd_1920_1080_25fps.mp4",
+    "cover": "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=640&q=75&auto=format&fit=crop",
+    "style": "Hip Hop",
+    "caption": "foundations first. bounce → isolation → combo. full course on Densen.",
+    "hashtags": [
+      "#hiphop",
+      "#foundations",
+      "#bboy"
+    ],
+    "audioId": "a5",
+    "likes": 3410,
+    "shares": 188,
+    "views": 56800,
+    "lessonRef": "c_hiphop1",
+    "comments": [
+      {
+        "id": "cm11",
+        "userId": "u_luca",
+        "text": "drills don't lie 💯",
+        "time": "1d",
+        "likes": 52
+      }
+    ]
+  },
+  {
+    "id": "p8",
+    "userId": "u_elsa",
+    "video": "https://videos.pexels.com/video-files/3195394/3195394-hd_1920_1080_25fps.mp4",
+    "cover": "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=640&q=75&auto=format&fit=crop",
+    "style": "Contemporary",
+    "caption": "duet attempt on maria's phrase — side by side version 🤍",
+    "hashtags": [
+      "#contemporary",
+      "#duet",
+      "#collab"
+    ],
+    "audioId": "a4",
+    "likes": 1420,
+    "shares": 58,
+    "views": 18700,
+    "duetOf": "p3",
+    "choreoBy": "u_maria",
+    "lessonRef": "c_contemp1",
+    "comments": [
+      {
+        "id": "cm12",
+        "userId": "u_maria",
+        "text": "you added a variation on the rise — beautiful",
+        "time": "6h",
+        "likes": 94
+      }
+    ]
+  }
+]

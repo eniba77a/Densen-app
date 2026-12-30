@@ -7,7 +7,9 @@
     "dev": "vite --host 0.0.0.0 --port ${PORT:-5173}",
     "build": "vite build",
     "preview": "vite preview --host 0.0.0.0 --port ${PORT:-5173}",
-    "test": "vitest run"
+    "test": "vitest run",
+    "godot:export": "bun scripts/export-godot.ts",
+    "godot:check": "bun scripts/export-godot.ts --check"
   },
   "dependencies": {
     "convex": "^1.19.0",

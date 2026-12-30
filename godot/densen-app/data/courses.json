@@ -1,0 +1,581 @@
+[
+  {
+    "id": "c_hiphop1",
+    "title": "Hip Hop Foundations",
+    "teacherId": "u_alex",
+    "style": "Hip Hop",
+    "level": "Beginner",
+    "cover": "https://images.unsplash.com/photo-1535525153412-5a42439a210d?w=640&q=75&auto=format&fit=crop",
+    "trailer": "https://videos.pexels.com/video-files/3195394/3195394-hd_1920_1080_25fps.mp4",
+    "featured": true,
+    "popular": true,
+    "enrolled": 48200,
+    "rating": 4.9,
+    "about": "Build real hip hop foundations: groove, bounce, isolation and timing. Every drill comes from authentic street styles and is broken down step by step so absolute beginners can follow along.",
+    "lessons": [
+      {
+        "id": "l_h1",
+        "title": "The Bounce & Basic Groove",
+        "dur": 12,
+        "video": "https://videos.pexels.com/video-files/3195394/3195394-hd_1920_1080_25fps.mp4",
+        "moves": [
+          {
+            "name": "Two-step bounce",
+            "timing": "Counts 1–2",
+            "tip": "Stay low, knees soft, chest relaxed."
+          },
+          {
+            "name": "Shoulder groove",
+            "timing": "Counts 3–4",
+            "tip": "Let the shoulders answer the beat."
+          },
+          {
+            "name": "Full body groove",
+            "timing": "Counts 5–8",
+            "tip": "Imagine the music is moving you, not the other way."
+          }
+        ],
+        "desc": "Everything in hip hop sits on top of the groove. We start with the two-step bounce and grow it into a full-body foundation groove you can use in any song."
+      },
+      {
+        "id": "l_h2",
+        "title": "Isolations: Head, Chest, Hips",
+        "dur": 14,
+        "video": "https://videos.pexels.com/video-files/3195394/3195394-hd_1920_1080_25fps.mp4",
+        "moves": [
+          {
+            "name": "Head isolation",
+            "timing": "4 × 8 counts",
+            "tip": "Move one thing at a time — check in a mirror."
+          },
+          {
+            "name": "Chest pop & circles",
+            "timing": "4 × 8 counts",
+            "tip": "Exhale on the pop for extra sharpness."
+          },
+          {
+            "name": "Hip figure-8",
+            "timing": "4 × 8 counts",
+            "tip": "Knees slightly bent gives you the range."
+          }
+        ],
+        "desc": "Isolations are your vocabulary. Master moving one body part independently and combinations stop feeling impossible."
+      },
+      {
+        "id": "l_h3",
+        "title": "Your First 8-Count Combination",
+        "dur": 16,
+        "video": "https://videos.pexels.com/video-files/3195394/3195394-hd_1920_1080_25fps.mp4",
+        "moves": [
+          {
+            "name": "Step-touch pivot",
+            "timing": "Counts 1–4",
+            "tip": "Pivot from the ball of the foot."
+          },
+          {
+            "name": "Body roll to freeze",
+            "timing": "Counts 5–8",
+            "tip": "Hit the freeze exactly on the snare."
+          },
+          {
+            "name": "Full combo at 75%",
+            "timing": "2 × 8 counts",
+            "tip": "Clean beats fast. Speed comes later."
+          }
+        ],
+        "desc": "Time to chain it together. We learn a beginner 8-count combination at half speed, then clean it up before adding energy."
+      },
+      {
+        "id": "l_h4",
+        "title": "Grooving Through a Whole Song",
+        "dur": 18,
+        "video": "https://videos.pexels.com/video-files/3195394/3195394-hd_1920_1080_25fps.mp4",
+        "moves": [
+          {
+            "name": "Transition drill",
+            "timing": "Loop 8 counts",
+            "tip": "Never stop moving between hits."
+          },
+          {
+            "name": "Freestyle prompts",
+            "timing": "4 × 16 counts",
+            "tip": "Use one new element per phrase."
+          }
+        ],
+        "desc": "The final test: keep your groove alive for a full track. We practice transitions and simple freestyle prompts so you never stand still."
+      }
+    ],
+    "minutes": 60,
+    "pricing": {
+      "accessModel": "free",
+      "priceCents": 0,
+      "creditPrice": 0
+    }
+  },
+  {
+    "id": "c_commercial1",
+    "title": "Commercial Choreography: Stage Ready",
+    "teacherId": "u_sara",
+    "style": "Commercial",
+    "level": "Intermediate",
+    "cover": "https://images.unsplash.com/photo-1508807526345-15e9b5f4eaff?w=640&q=75&auto=format&fit=crop",
+    "trailer": "https://videos.pexels.com/video-files/3209828/3209828-hd_1920_1080_25fps.mp4",
+    "featured": true,
+    "isNew": true,
+    "enrolled": 31400,
+    "rating": 4.8,
+    "about": "Learn a full commercial routine built for the camera. Lines, texture, performance energy — this is the course that makes your videos look professional.",
+    "lessons": [
+      {
+        "id": "l_c1",
+        "title": "Camera Lines & Angles",
+        "dur": 13,
+        "video": "https://videos.pexels.com/video-files/3195394/3195394-hd_1920_1080_25fps.mp4",
+        "moves": [
+          {
+            "name": "Straight-line reach",
+            "timing": "8 counts",
+            "tip": "Extend through the fingertips, not the elbow."
+          },
+          {
+            "name": "Diagonal walk",
+            "timing": "8 counts",
+            "tip": "Cross slightly downstage for depth."
+          }
+        ],
+        "desc": "Commercial dance lives on camera. We map the frame and learn where your lines read strongest."
+      },
+      {
+        "id": "l_c2",
+        "title": "Texture: Sharp vs Smooth",
+        "dur": 15,
+        "video": "https://videos.pexels.com/video-files/3195394/3195394-hd_1920_1080_25fps.mp4",
+        "moves": [
+          {
+            "name": "Staccato hits",
+            "timing": "8 counts",
+            "tip": " Imagine hitting a wall and stopping instantly."
+          },
+          {
+            "name": "Melt transitions",
+            "timing": "8 counts",
+            "tip": "Let one movement pour into the next."
+          }
+        ],
+        "desc": "Texture is what separates dancers who execute steps from dancers who perform."
+      },
+      {
+        "id": "l_c3",
+        "title": "The Full Routine",
+        "dur": 22,
+        "video": "https://videos.pexels.com/video-files/3195394/3195394-hd_1920_1080_25fps.mp4",
+        "moves": [
+          {
+            "name": "Verse 1 combo",
+            "timing": "16 counts",
+            "tip": "Film yourself — the camera sees what you miss."
+          },
+          {
+            "name": "Chorus drop",
+            "timing": "16 counts",
+            "tip": "Energy up, but stay controlled."
+          },
+          {
+            "name": "Performance run",
+            "timing": "Full track",
+            "tip": "Give 110% like the camera is your best friend."
+          }
+        ],
+        "desc": "The complete routine, built section by section, then performed full-out with performance notes."
+      }
+    ],
+    "minutes": 50,
+    "pricing": {
+      "accessModel": "paid_credits",
+      "priceCents": 800,
+      "creditPrice": 80
+    }
+  },
+  {
+    "id": "c_contemp1",
+    "title": "Contemporary: Floorwork & Flow",
+    "teacherId": "u_maria",
+    "style": "Contemporary",
+    "level": "Intermediate",
+    "cover": "https://images.unsplash.com/photo-1518609878373-06d740f60d8b?w=640&q=75&auto=format&fit=crop",
+    "trailer": "https://videos.pexels.com/video-files/3195394/3195394-hd_1920_1080_25fps.mp4",
+    "featured": true,
+    "enrolled": 22700,
+    "rating": 4.9,
+    "about": "Fluid floorwork, breath-driven phrasing and safe falling techniques. Contemporary that feels like water and lands like thunder.",
+    "lessons": [
+      {
+        "id": "l_f1",
+        "title": "Safe Falling & Weight",
+        "dur": 14,
+        "video": "https://videos.pexels.com/video-files/3195394/3195394-hd_1920_1080_25fps.mp4",
+        "moves": [
+          {
+            "name": "Back slide fall",
+            "timing": "8 counts",
+            "tip": "Release the head last, land on flesh not bone."
+          },
+          {
+            "name": "Shoulder roll",
+            "timing": "8 counts",
+            "tip": "Round like a ball, never flat."
+          }
+        ],
+        "desc": "Floorwork starts with trust in the floor. We learn weight release and how to fall safely and beautifully."
+      },
+      {
+        "id": "l_f2",
+        "title": "Breath & Phrasing",
+        "dur": 16,
+        "video": "https://videos.pexels.com/video-files/3195394/3195394-hd_1920_1080_25fps.mp4",
+        "moves": [
+          {
+            "name": "Sigh swing",
+            "timing": "8 counts",
+            "tip": "Inhale up, exhale down."
+          },
+          {
+            "name": "Sustained curve",
+            "timing": "16 counts",
+            "tip": "Move through the music's breath, not its beat."
+          }
+        ],
+        "desc": "Contemporary phrasing is breath made visible. Learn to ride the score instead of counting it."
+      },
+      {
+        "id": "l_f3",
+        "title": "Fluid Combination",
+        "dur": 20,
+        "video": "https://videos.pexels.com/video-files/3195394/3195394-hd_1920_1080_25fps.mp4",
+        "moves": [
+          {
+            "name": "Floor-to-stand spiral",
+            "timing": "16 counts",
+            "tip": "Push the floor away, spiral up."
+          },
+          {
+            "name": "Traveling phrase",
+            "timing": "32 counts",
+            "tip": "Cover space with intention."
+          }
+        ],
+        "desc": "A complete contemporary phrase combining floorwork, rises and traveling movement."
+      }
+    ],
+    "minutes": 50,
+    "pricing": {
+      "accessModel": "paid_credits",
+      "priceCents": 800,
+      "creditPrice": 80
+    }
+  },
+  {
+    "id": "c_jazz1",
+    "title": "Jazz Technique & Style",
+    "teacherId": "u_kejsi",
+    "style": "Jazz",
+    "level": "Beginner",
+    "cover": "https://images.unsplash.com/photo-1512909006721-3d6018887383?w=640&q=75&auto=format&fit=crop",
+    "trailer": "https://videos.pexels.com/video-files/3209828/3209828-hd_1920_1080_25fps.mp4",
+    "popular": true,
+    "enrolled": 18900,
+    "rating": 4.7,
+    "about": "Turns, kicks, lines and that unmistakable jazz attitude. A technique course dressed in performance.",
+    "lessons": [
+      {
+        "id": "l_j1",
+        "title": "Jazz Walks & Posture",
+        "dur": 12,
+        "video": "https://videos.pexels.com/video-files/3195394/3195394-hd_1920_1080_25fps.mp4",
+        "moves": [
+          {
+            "name": "Basic jazz walk",
+            "timing": "8 counts",
+            "tip": "Roll through the foot, chest proud."
+          },
+          {
+            "name": "Contrast walk",
+            "timing": "8 counts",
+            "tip": "Big shape change on every step."
+          }
+        ],
+        "desc": "The jazz walk is your signature. We build it from posture and attitude."
+      },
+      {
+        "id": "l_j2",
+        "title": "Pirouette Prep & Turns",
+        "dur": 16,
+        "video": "https://videos.pexels.com/video-files/3195394/3195394-hd_1920_1080_25fps.mp4",
+        "moves": [
+          {
+            "name": "Passé balance",
+            "timing": "4 × 8",
+            "tip": "Spot your focal point on every turn."
+          },
+          {
+            "name": "Double pirouette",
+            "timing": "4 attempts",
+            "tip": "Push the floor, don't spin the floor."
+          }
+        ],
+        "desc": "Clean turning technique: spot, passé, and the release that makes doubles happen."
+      }
+    ],
+    "minutes": 28,
+    "pricing": {
+      "accessModel": "credits",
+      "priceCents": 0,
+      "creditPrice": 60
+    }
+  },
+  {
+    "id": "c_latin1",
+    "title": "Latin Rhythms: Salsa & Bachata",
+    "teacherId": "u_denisa",
+    "style": "Latin",
+    "level": "Beginner",
+    "cover": "https://images.unsplash.com/photo-1543487945-139a97f387d5?w=640&q=75&auto=format&fit=crop",
+    "trailer": "https://videos.pexels.com/video-files/3195394/3195394-hd_1920_1080_25fps.mp4",
+    "popular": true,
+    "enrolled": 26100,
+    "rating": 4.8,
+    "about": "Find the rhythm, find a partner, find the joy. Salsa On1 basics and bachata sensuality, broken down with musicality first.",
+    "lessons": [
+      {
+        "id": "l_l1",
+        "title": "Salsa Basic On1",
+        "dur": 12,
+        "video": "https://videos.pexels.com/video-files/3195394/3195394-hd_1920_1080_25fps.mp4",
+        "moves": [
+          {
+            "name": "Forward-back basic",
+            "timing": "Counts 1–2–3, 5–6–7",
+            "tip": "The 4 and 8 are for weight transfer, pause and feel it."
+          },
+          {
+            "name": "Side basic",
+            "timing": "8 counts",
+            "tip": "Small steps, big rhythm."
+          }
+        ],
+        "desc": "Musicality before steps. We find the clave, then learn the On1 basic with proper weight transfer."
+      },
+      {
+        "id": "l_l2",
+        "title": "Bachata Box & Hip Accent",
+        "dur": 14,
+        "video": "https://videos.pexels.com/video-files/3195394/3195394-hd_1920_1080_25fps.mp4",
+        "moves": [
+          {
+            "name": "Box step",
+            "timing": "8 counts",
+            "tip": "Lift the heel on 4 and 8 for the hip pop."
+          },
+          {
+            "name": "Turn signal basics",
+            "timing": "8 counts",
+            "tip": "Lead with intention, follow with soft arms."
+          }
+        ],
+        "desc": "The bachata box plus the signature hip accent that makes it look effortless."
+      }
+    ],
+    "minutes": 26,
+    "pricing": {
+      "accessModel": "paid_credits",
+      "priceCents": 200,
+      "creditPrice": 20
+    }
+  },
+  {
+    "id": "c_kids1",
+    "title": "Kids Hip Hop: Fun Foundations",
+    "teacherId": "u_sara",
+    "style": "Kids",
+    "level": "Kids",
+    "cover": "https://images.unsplash.com/photo-1516131206008-dd041a9764fd?w=640&q=75&auto=format&fit=crop",
+    "trailer": "https://videos.pexels.com/video-files/3209828/3209828-hd_1920_1080_25fps.mp4",
+    "popular": true,
+    "enrolled": 35600,
+    "rating": 5,
+    "about": "A safe, playful introduction to hip hop for dancers aged 6–12. Games, grooves and a routine to show the family. Parental controls respected throughout.",
+    "lessons": [
+      {
+        "id": "l_k1",
+        "title": "Animal Grooves",
+        "dur": 10,
+        "video": "https://videos.pexels.com/video-files/3195394/3195394-hd_1920_1080_25fps.mp4",
+        "moves": [
+          {
+            "name": "Frog bounce",
+            "timing": "8 counts",
+            "tip": "Big jump, soft landing!"
+          },
+          {
+            "name": "Snake arms",
+            "timing": "8 counts",
+            "tip": "Wiggle one arm at a time."
+          }
+        ],
+        "desc": "We learn grooves by pretending to be animals. Parents: this one gets silly."
+      },
+      {
+        "id": "l_k2",
+        "title": "My First Routine",
+        "dur": 12,
+        "video": "https://videos.pexels.com/video-files/3195394/3195394-hd_1920_1080_25fps.mp4",
+        "moves": [
+          {
+            "name": "Clap combo",
+            "timing": "16 counts",
+            "tip": "Claps land exactly with the beat."
+          },
+          {
+            "name": "Freeze dance",
+            "timing": "Game",
+            "tip": "When the music stops — statue!"
+          }
+        ],
+        "desc": "A super-fun mini routine kids can perform after one session."
+      }
+    ],
+    "minutes": 22,
+    "pricing": {
+      "accessModel": "free",
+      "priceCents": 0,
+      "creditPrice": 0
+    }
+  },
+  {
+    "id": "c_begin1",
+    "title": "Absolute Beginners: First Steps",
+    "teacherId": "u_maria",
+    "style": "Beginners",
+    "level": "Beginner",
+    "cover": "https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b?w=640&q=75&auto=format&fit=crop",
+    "trailer": "https://videos.pexels.com/video-files/3195394/3195394-hd_1920_1080_25fps.mp4",
+    "isNew": true,
+    "enrolled": 41200,
+    "rating": 4.9,
+    "about": "Never danced before? Perfect. This course assumes zero experience and builds rhythm, coordination and confidence in 20 minutes a day.",
+    "lessons": [
+      {
+        "id": "l_b1",
+        "title": "Finding the Beat",
+        "dur": 10,
+        "video": "https://videos.pexels.com/video-files/3195394/3195394-hd_1920_1080_25fps.mp4",
+        "moves": [
+          {
+            "name": "Clap on 2 & 4",
+            "timing": "8 counts",
+            "tip": "The snare is your anchor."
+          },
+          {
+            "name": "March & bounce",
+            "timing": "8 counts",
+            "tip": "Small bounces wake up the body."
+          }
+        ],
+        "desc": "Rhythm is a skill, not a gift. We train your ears and your feet together."
+      },
+      {
+        "id": "l_b2",
+        "title": "Coordination Basics",
+        "dur": 12,
+        "video": "https://videos.pexels.com/video-files/3195394/3195394-hd_1920_1080_25fps.mp4",
+        "moves": [
+          {
+            "name": "Opposite arm & foot",
+            "timing": "8 counts",
+            "tip": "Go slow — accuracy first."
+          },
+          {
+            "name": "Cross-crawl step",
+            "timing": "8 counts",
+            "tip": "This wires your brain for choreography."
+          }
+        ],
+        "desc": "Simple coordination drills that make every future class easier."
+      },
+      {
+        "id": "l_b3",
+        "title": "Confidence Combo",
+        "dur": 14,
+        "video": "https://videos.pexels.com/video-files/3195394/3195394-hd_1920_1080_25fps.mp4",
+        "moves": [
+          {
+            "name": "8-count combo",
+            "timing": "16 counts",
+            "tip": "Smile — it changes your movement."
+          }
+        ],
+        "desc": "Your first real combination, built for confidence and filmed for memories."
+      }
+    ],
+    "minutes": 36,
+    "pricing": {
+      "accessModel": "free",
+      "priceCents": 0,
+      "creditPrice": 0
+    }
+  },
+  {
+    "id": "c_adv1",
+    "title": "Advanced: Performance Intensive",
+    "teacherId": "u_sara",
+    "style": "Advanced",
+    "level": "Advanced",
+    "cover": "https://images.unsplash.com/photo-1526218626217-dc65a29bb444?w=640&q=75&auto=format&fit=crop",
+    "trailer": "https://videos.pexels.com/video-files/3209828/3209828-hd_1920_1080_25fps.mp4",
+    "isNew": true,
+    "enrolled": 9800,
+    "rating": 4.9,
+    "about": "For experienced dancers: complex choreography, stamina conditioning and the performance mindset that wins jobs and battles.",
+    "lessons": [
+      {
+        "id": "l_a1",
+        "title": "Complex Phrasing",
+        "dur": 18,
+        "video": "https://videos.pexels.com/video-files/3195394/3195394-hd_1920_1080_25fps.mp4",
+        "moves": [
+          {
+            "name": "Polyrhythm layers",
+            "timing": "16 counts",
+            "tip": "Count one rhythm, dance another."
+          },
+          {
+            "name": "Directional shifts",
+            "timing": "16 counts",
+            "tip": "Commit or it reads as a mistake."
+          }
+        ],
+        "desc": "Hard counting, quick changes, no safety nets. This is where technique becomes artistry."
+      },
+      {
+        "id": "l_a2",
+        "title": "Stamina & Full-Out Runs",
+        "dur": 20,
+        "video": "https://videos.pexels.com/video-files/3195394/3195394-hd_1920_1080_25fps.mp4",
+        "moves": [
+          {
+            "name": "3-run circuit",
+            "timing": "Full routine ×3",
+            "tip": "The last run should be your best."
+          }
+        ],
+        "desc": "Conditioning for dancers: perform full-out three times without losing shape or face."
+      }
+    ],
+    "minutes": 38,
+    "pricing": {
+      "accessModel": "paid",
+      "priceCents": 1200,
+      "creditPrice": 0
+    }
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "id": "lv1",
+    "title": "Hip Hop Groove — Open Level",
+    "teacherId": "u_alex",
+    "style": "Hip Hop",
+    "startsIn": "Live now",
+    "viewers": 2140,
+    "cover": "https://images.unsplash.com/photo-1535525153412-5a42439a210d?w=640&q=75&auto=format&fit=crop",
+    "live": true
+  },
+  {
+    "id": "lv2",
+    "title": "Latin Partnerwork Basics",
+    "teacherId": "u_denisa",
+    "style": "Latin",
+    "startsIn": "in 2h 30m",
+    "cover": "https://images.unsplash.com/photo-1543487945-139a97f387d5?w=640&q=75&auto=format&fit=crop"
+  },
+  {
+    "id": "lv3",
+    "title": "Commercial: Camera Ready",
+    "teacherId": "u_maya",
+    "style": "Commercial",
+    "startsIn": "Tomorrow 18:00",
+    "cover": "https://images.unsplash.com/photo-1508807526345-15e9b5f4eaff?w=640&q=75&auto=format&fit=crop"
+  },
+  {
+    "id": "lv4",
+    "title": "Kids Saturday Special",
+    "teacherId": "u_sara",
+    "style": "Kids",
+    "startsIn": "Sat 10:00",
+    "cover": "https://images.unsplash.com/photo-1516131206008-dd041a9764fd?w=640&q=75&auto=format&fit=crop"
+  }
+]

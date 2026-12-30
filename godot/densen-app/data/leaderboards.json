@@ -1,0 +1,1058 @@
+{
+  "dancers": {
+    "Weekly": [
+      {
+        "userId": "u_sara",
+        "xp": 4200,
+        "delta": "+120",
+        "metric": "205 likes"
+      },
+      {
+        "userId": "u_luca",
+        "xp": 3970,
+        "delta": "-7",
+        "metric": "190 likes"
+      },
+      {
+        "userId": "u_maya",
+        "xp": 3740,
+        "delta": "+102",
+        "metric": "175 likes"
+      },
+      {
+        "userId": "u_alex",
+        "xp": 3270,
+        "delta": "-21",
+        "metric": "159 likes"
+      },
+      {
+        "userId": "u_jona",
+        "xp": 3040,
+        "delta": "+84",
+        "metric": "144 likes"
+      },
+      {
+        "userId": "me",
+        "xp": 2810,
+        "delta": "-35",
+        "metric": "129 likes"
+      },
+      {
+        "userId": "u_elsa",
+        "xp": 2340,
+        "delta": "+66",
+        "metric": "114 likes"
+      },
+      {
+        "userId": "u_luan",
+        "xp": 2110,
+        "delta": "-9",
+        "metric": "98 likes"
+      },
+      {
+        "userId": "u_kejsi",
+        "xp": 1880,
+        "delta": "+48",
+        "metric": "83 likes"
+      },
+      {
+        "userId": "u_noa",
+        "xp": 1410,
+        "delta": "-23",
+        "metric": "68 likes"
+      }
+    ],
+    "Monthly": [
+      {
+        "userId": "u_sara",
+        "xp": 17640,
+        "delta": "+120",
+        "metric": "861 likes"
+      },
+      {
+        "userId": "u_luca",
+        "xp": 16674,
+        "delta": "-7",
+        "metric": "797 likes"
+      },
+      {
+        "userId": "u_maya",
+        "xp": 15708,
+        "delta": "+102",
+        "metric": "733 likes"
+      },
+      {
+        "userId": "u_alex",
+        "xp": 13734,
+        "delta": "-21",
+        "metric": "669 likes"
+      },
+      {
+        "userId": "u_jona",
+        "xp": 12768,
+        "delta": "+84",
+        "metric": "605 likes"
+      },
+      {
+        "userId": "me",
+        "xp": 11802,
+        "delta": "-35",
+        "metric": "541 likes"
+      },
+      {
+        "userId": "u_elsa",
+        "xp": 9828,
+        "delta": "+66",
+        "metric": "477 likes"
+      },
+      {
+        "userId": "u_luan",
+        "xp": 8862,
+        "delta": "-9",
+        "metric": "413 likes"
+      },
+      {
+        "userId": "u_kejsi",
+        "xp": 7896,
+        "delta": "+48",
+        "metric": "349 likes"
+      },
+      {
+        "userId": "u_noa",
+        "xp": 5922,
+        "delta": "-23",
+        "metric": "285 likes"
+      }
+    ],
+    "All time": [
+      {
+        "userId": "u_sara",
+        "xp": 151200,
+        "delta": "+120",
+        "metric": "7380 likes"
+      },
+      {
+        "userId": "u_luca",
+        "xp": 142920,
+        "delta": "-7",
+        "metric": "6831 likes"
+      },
+      {
+        "userId": "u_maya",
+        "xp": 134640,
+        "delta": "+102",
+        "metric": "6282 likes"
+      },
+      {
+        "userId": "u_alex",
+        "xp": 117720,
+        "delta": "-21",
+        "metric": "5733 likes"
+      },
+      {
+        "userId": "u_jona",
+        "xp": 109440,
+        "delta": "+84",
+        "metric": "5184 likes"
+      },
+      {
+        "userId": "me",
+        "xp": 101160,
+        "delta": "-35",
+        "metric": "4635 likes"
+      },
+      {
+        "userId": "u_elsa",
+        "xp": 84240,
+        "delta": "+66",
+        "metric": "4086 likes"
+      },
+      {
+        "userId": "u_luan",
+        "xp": 75960,
+        "delta": "-9",
+        "metric": "3537 likes"
+      },
+      {
+        "userId": "u_kejsi",
+        "xp": 67680,
+        "delta": "+48",
+        "metric": "2988 likes"
+      },
+      {
+        "userId": "u_noa",
+        "xp": 50760,
+        "delta": "-23",
+        "metric": "2439 likes"
+      }
+    ]
+  },
+  "creators": {
+    "Weekly": [
+      {
+        "userId": "u_maya",
+        "xp": 4200,
+        "delta": "+120",
+        "metric": "205 videos"
+      },
+      {
+        "userId": "u_sara",
+        "xp": 3970,
+        "delta": "-7",
+        "metric": "190 videos"
+      },
+      {
+        "userId": "u_maria",
+        "xp": 3740,
+        "delta": "+102",
+        "metric": "175 videos"
+      },
+      {
+        "userId": "u_alex",
+        "xp": 3270,
+        "delta": "-21",
+        "metric": "159 videos"
+      },
+      {
+        "userId": "u_jona",
+        "xp": 3040,
+        "delta": "+84",
+        "metric": "144 videos"
+      },
+      {
+        "userId": "u_elsa",
+        "xp": 2810,
+        "delta": "-35",
+        "metric": "129 videos"
+      },
+      {
+        "userId": "me",
+        "xp": 2340,
+        "delta": "+66",
+        "metric": "114 videos"
+      },
+      {
+        "userId": "u_luca",
+        "xp": 2110,
+        "delta": "-9",
+        "metric": "98 videos"
+      },
+      {
+        "userId": "u_denisa",
+        "xp": 1880,
+        "delta": "+48",
+        "metric": "83 videos"
+      },
+      {
+        "userId": "u_kejsi",
+        "xp": 1410,
+        "delta": "-23",
+        "metric": "68 videos"
+      }
+    ],
+    "Monthly": [
+      {
+        "userId": "u_maya",
+        "xp": 17640,
+        "delta": "+120",
+        "metric": "861 videos"
+      },
+      {
+        "userId": "u_sara",
+        "xp": 16674,
+        "delta": "-7",
+        "metric": "797 videos"
+      },
+      {
+        "userId": "u_maria",
+        "xp": 15708,
+        "delta": "+102",
+        "metric": "733 videos"
+      },
+      {
+        "userId": "u_alex",
+        "xp": 13734,
+        "delta": "-21",
+        "metric": "669 videos"
+      },
+      {
+        "userId": "u_jona",
+        "xp": 12768,
+        "delta": "+84",
+        "metric": "605 videos"
+      },
+      {
+        "userId": "u_elsa",
+        "xp": 11802,
+        "delta": "-35",
+        "metric": "541 videos"
+      },
+      {
+        "userId": "me",
+        "xp": 9828,
+        "delta": "+66",
+        "metric": "477 videos"
+      },
+      {
+        "userId": "u_luca",
+        "xp": 8862,
+        "delta": "-9",
+        "metric": "413 videos"
+      },
+      {
+        "userId": "u_denisa",
+        "xp": 7896,
+        "delta": "+48",
+        "metric": "349 videos"
+      },
+      {
+        "userId": "u_kejsi",
+        "xp": 5922,
+        "delta": "-23",
+        "metric": "285 videos"
+      }
+    ],
+    "All time": [
+      {
+        "userId": "u_maya",
+        "xp": 151200,
+        "delta": "+120",
+        "metric": "7380 videos"
+      },
+      {
+        "userId": "u_sara",
+        "xp": 142920,
+        "delta": "-7",
+        "metric": "6831 videos"
+      },
+      {
+        "userId": "u_maria",
+        "xp": 134640,
+        "delta": "+102",
+        "metric": "6282 videos"
+      },
+      {
+        "userId": "u_alex",
+        "xp": 117720,
+        "delta": "-21",
+        "metric": "5733 videos"
+      },
+      {
+        "userId": "u_jona",
+        "xp": 109440,
+        "delta": "+84",
+        "metric": "5184 videos"
+      },
+      {
+        "userId": "u_elsa",
+        "xp": 101160,
+        "delta": "-35",
+        "metric": "4635 videos"
+      },
+      {
+        "userId": "me",
+        "xp": 84240,
+        "delta": "+66",
+        "metric": "4086 videos"
+      },
+      {
+        "userId": "u_luca",
+        "xp": 75960,
+        "delta": "-9",
+        "metric": "3537 videos"
+      },
+      {
+        "userId": "u_denisa",
+        "xp": 67680,
+        "delta": "+48",
+        "metric": "2988 videos"
+      },
+      {
+        "userId": "u_kejsi",
+        "xp": 50760,
+        "delta": "-23",
+        "metric": "2439 videos"
+      }
+    ]
+  },
+  "improved": {
+    "Weekly": [
+      {
+        "userId": "me",
+        "xp": 4200,
+        "delta": "+120",
+        "metric": "205 likes"
+      },
+      {
+        "userId": "u_jona",
+        "xp": 3970,
+        "delta": "-7",
+        "metric": "190 likes"
+      },
+      {
+        "userId": "u_noa",
+        "xp": 3740,
+        "delta": "+102",
+        "metric": "175 likes"
+      },
+      {
+        "userId": "u_elsa",
+        "xp": 3270,
+        "delta": "-21",
+        "metric": "159 likes"
+      },
+      {
+        "userId": "u_luan",
+        "xp": 3040,
+        "delta": "+84",
+        "metric": "144 likes"
+      },
+      {
+        "userId": "u_arben",
+        "xp": 2810,
+        "delta": "-35",
+        "metric": "129 likes"
+      },
+      {
+        "userId": "u_luca",
+        "xp": 2340,
+        "delta": "+66",
+        "metric": "114 likes"
+      },
+      {
+        "userId": "u_kejsi",
+        "xp": 2110,
+        "delta": "-9",
+        "metric": "98 likes"
+      },
+      {
+        "userId": "u_maya",
+        "xp": 1880,
+        "delta": "+48",
+        "metric": "83 likes"
+      },
+      {
+        "userId": "u_sara",
+        "xp": 1410,
+        "delta": "-23",
+        "metric": "68 likes"
+      }
+    ],
+    "Monthly": [
+      {
+        "userId": "me",
+        "xp": 17640,
+        "delta": "+120",
+        "metric": "861 likes"
+      },
+      {
+        "userId": "u_jona",
+        "xp": 16674,
+        "delta": "-7",
+        "metric": "797 likes"
+      },
+      {
+        "userId": "u_noa",
+        "xp": 15708,
+        "delta": "+102",
+        "metric": "733 likes"
+      },
+      {
+        "userId": "u_elsa",
+        "xp": 13734,
+        "delta": "-21",
+        "metric": "669 likes"
+      },
+      {
+        "userId": "u_luan",
+        "xp": 12768,
+        "delta": "+84",
+        "metric": "605 likes"
+      },
+      {
+        "userId": "u_arben",
+        "xp": 11802,
+        "delta": "-35",
+        "metric": "541 likes"
+      },
+      {
+        "userId": "u_luca",
+        "xp": 9828,
+        "delta": "+66",
+        "metric": "477 likes"
+      },
+      {
+        "userId": "u_kejsi",
+        "xp": 8862,
+        "delta": "-9",
+        "metric": "413 likes"
+      },
+      {
+        "userId": "u_maya",
+        "xp": 7896,
+        "delta": "+48",
+        "metric": "349 likes"
+      },
+      {
+        "userId": "u_sara",
+        "xp": 5922,
+        "delta": "-23",
+        "metric": "285 likes"
+      }
+    ],
+    "All time": [
+      {
+        "userId": "me",
+        "xp": 151200,
+        "delta": "+120",
+        "metric": "7380 likes"
+      },
+      {
+        "userId": "u_jona",
+        "xp": 142920,
+        "delta": "-7",
+        "metric": "6831 likes"
+      },
+      {
+        "userId": "u_noa",
+        "xp": 134640,
+        "delta": "+102",
+        "metric": "6282 likes"
+      },
+      {
+        "userId": "u_elsa",
+        "xp": 117720,
+        "delta": "-21",
+        "metric": "5733 likes"
+      },
+      {
+        "userId": "u_luan",
+        "xp": 109440,
+        "delta": "+84",
+        "metric": "5184 likes"
+      },
+      {
+        "userId": "u_arben",
+        "xp": 101160,
+        "delta": "-35",
+        "metric": "4635 likes"
+      },
+      {
+        "userId": "u_luca",
+        "xp": 84240,
+        "delta": "+66",
+        "metric": "4086 likes"
+      },
+      {
+        "userId": "u_kejsi",
+        "xp": 75960,
+        "delta": "-9",
+        "metric": "3537 likes"
+      },
+      {
+        "userId": "u_maya",
+        "xp": 67680,
+        "delta": "+48",
+        "metric": "2988 likes"
+      },
+      {
+        "userId": "u_sara",
+        "xp": 50760,
+        "delta": "-23",
+        "metric": "2439 likes"
+      }
+    ]
+  },
+  "challenge": {
+    "Weekly": [
+      {
+        "userId": "u_jona",
+        "xp": 4200,
+        "delta": "+120",
+        "metric": "205 likes"
+      },
+      {
+        "userId": "u_luca",
+        "xp": 3970,
+        "delta": "-7",
+        "metric": "190 likes"
+      },
+      {
+        "userId": "u_luan",
+        "xp": 3740,
+        "delta": "+102",
+        "metric": "175 likes"
+      },
+      {
+        "userId": "u_sara",
+        "xp": 3270,
+        "delta": "-21",
+        "metric": "159 likes"
+      },
+      {
+        "userId": "me",
+        "xp": 3040,
+        "delta": "+84",
+        "metric": "144 likes"
+      },
+      {
+        "userId": "u_noa",
+        "xp": 2810,
+        "delta": "-35",
+        "metric": "129 likes"
+      },
+      {
+        "userId": "u_elsa",
+        "xp": 2340,
+        "delta": "+66",
+        "metric": "114 likes"
+      },
+      {
+        "userId": "u_kejsi",
+        "xp": 2110,
+        "delta": "-9",
+        "metric": "98 likes"
+      },
+      {
+        "userId": "u_maya",
+        "xp": 1880,
+        "delta": "+48",
+        "metric": "83 likes"
+      },
+      {
+        "userId": "u_alex",
+        "xp": 1410,
+        "delta": "-23",
+        "metric": "68 likes"
+      }
+    ],
+    "Monthly": [
+      {
+        "userId": "u_jona",
+        "xp": 17640,
+        "delta": "+120",
+        "metric": "861 likes"
+      },
+      {
+        "userId": "u_luca",
+        "xp": 16674,
+        "delta": "-7",
+        "metric": "797 likes"
+      },
+      {
+        "userId": "u_luan",
+        "xp": 15708,
+        "delta": "+102",
+        "metric": "733 likes"
+      },
+      {
+        "userId": "u_sara",
+        "xp": 13734,
+        "delta": "-21",
+        "metric": "669 likes"
+      },
+      {
+        "userId": "me",
+        "xp": 12768,
+        "delta": "+84",
+        "metric": "605 likes"
+      },
+      {
+        "userId": "u_noa",
+        "xp": 11802,
+        "delta": "-35",
+        "metric": "541 likes"
+      },
+      {
+        "userId": "u_elsa",
+        "xp": 9828,
+        "delta": "+66",
+        "metric": "477 likes"
+      },
+      {
+        "userId": "u_kejsi",
+        "xp": 8862,
+        "delta": "-9",
+        "metric": "413 likes"
+      },
+      {
+        "userId": "u_maya",
+        "xp": 7896,
+        "delta": "+48",
+        "metric": "349 likes"
+      },
+      {
+        "userId": "u_alex",
+        "xp": 5922,
+        "delta": "-23",
+        "metric": "285 likes"
+      }
+    ],
+    "All time": [
+      {
+        "userId": "u_jona",
+        "xp": 151200,
+        "delta": "+120",
+        "metric": "7380 likes"
+      },
+      {
+        "userId": "u_luca",
+        "xp": 142920,
+        "delta": "-7",
+        "metric": "6831 likes"
+      },
+      {
+        "userId": "u_luan",
+        "xp": 134640,
+        "delta": "+102",
+        "metric": "6282 likes"
+      },
+      {
+        "userId": "u_sara",
+        "xp": 117720,
+        "delta": "-21",
+        "metric": "5733 likes"
+      },
+      {
+        "userId": "me",
+        "xp": 109440,
+        "delta": "+84",
+        "metric": "5184 likes"
+      },
+      {
+        "userId": "u_noa",
+        "xp": 101160,
+        "delta": "-35",
+        "metric": "4635 likes"
+      },
+      {
+        "userId": "u_elsa",
+        "xp": 84240,
+        "delta": "+66",
+        "metric": "4086 likes"
+      },
+      {
+        "userId": "u_kejsi",
+        "xp": 75960,
+        "delta": "-9",
+        "metric": "3537 likes"
+      },
+      {
+        "userId": "u_maya",
+        "xp": 67680,
+        "delta": "+48",
+        "metric": "2988 likes"
+      },
+      {
+        "userId": "u_alex",
+        "xp": 50760,
+        "delta": "-23",
+        "metric": "2439 likes"
+      }
+    ]
+  },
+  "consistent": {
+    "Weekly": [
+      {
+        "userId": "u_noa",
+        "xp": 4200,
+        "delta": "+120",
+        "metric": "205 likes"
+      },
+      {
+        "userId": "me",
+        "xp": 3970,
+        "delta": "-7",
+        "metric": "190 likes"
+      },
+      {
+        "userId": "u_jona",
+        "xp": 3740,
+        "delta": "+102",
+        "metric": "175 likes"
+      },
+      {
+        "userId": "u_sara",
+        "xp": 3270,
+        "delta": "-21",
+        "metric": "159 likes"
+      },
+      {
+        "userId": "u_alex",
+        "xp": 3040,
+        "delta": "+84",
+        "metric": "144 likes"
+      },
+      {
+        "userId": "u_maria",
+        "xp": 2810,
+        "delta": "-35",
+        "metric": "129 likes"
+      },
+      {
+        "userId": "u_elsa",
+        "xp": 2340,
+        "delta": "+66",
+        "metric": "114 likes"
+      },
+      {
+        "userId": "u_luan",
+        "xp": 2110,
+        "delta": "-9",
+        "metric": "98 likes"
+      },
+      {
+        "userId": "u_arben",
+        "xp": 1880,
+        "delta": "+48",
+        "metric": "83 likes"
+      },
+      {
+        "userId": "u_luca",
+        "xp": 1410,
+        "delta": "-23",
+        "metric": "68 likes"
+      }
+    ],
+    "Monthly": [
+      {
+        "userId": "u_noa",
+        "xp": 17640,
+        "delta": "+120",
+        "metric": "861 likes"
+      },
+      {
+        "userId": "me",
+        "xp": 16674,
+        "delta": "-7",
+        "metric": "797 likes"
+      },
+      {
+        "userId": "u_jona",
+        "xp": 15708,
+        "delta": "+102",
+        "metric": "733 likes"
+      },
+      {
+        "userId": "u_sara",
+        "xp": 13734,
+        "delta": "-21",
+        "metric": "669 likes"
+      },
+      {
+        "userId": "u_alex",
+        "xp": 12768,
+        "delta": "+84",
+        "metric": "605 likes"
+      },
+      {
+        "userId": "u_maria",
+        "xp": 11802,
+        "delta": "-35",
+        "metric": "541 likes"
+      },
+      {
+        "userId": "u_elsa",
+        "xp": 9828,
+        "delta": "+66",
+        "metric": "477 likes"
+      },
+      {
+        "userId": "u_luan",
+        "xp": 8862,
+        "delta": "-9",
+        "metric": "413 likes"
+      },
+      {
+        "userId": "u_arben",
+        "xp": 7896,
+        "delta": "+48",
+        "metric": "349 likes"
+      },
+      {
+        "userId": "u_luca",
+        "xp": 5922,
+        "delta": "-23",
+        "metric": "285 likes"
+      }
+    ],
+    "All time": [
+      {
+        "userId": "u_noa",
+        "xp": 151200,
+        "delta": "+120",
+        "metric": "7380 likes"
+      },
+      {
+        "userId": "me",
+        "xp": 142920,
+        "delta": "-7",
+        "metric": "6831 likes"
+      },
+      {
+        "userId": "u_jona",
+        "xp": 134640,
+        "delta": "+102",
+        "metric": "6282 likes"
+      },
+      {
+        "userId": "u_sara",
+        "xp": 117720,
+        "delta": "-21",
+        "metric": "5733 likes"
+      },
+      {
+        "userId": "u_alex",
+        "xp": 109440,
+        "delta": "+84",
+        "metric": "5184 likes"
+      },
+      {
+        "userId": "u_maria",
+        "xp": 101160,
+        "delta": "-35",
+        "metric": "4635 likes"
+      },
+      {
+        "userId": "u_elsa",
+        "xp": 84240,
+        "delta": "+66",
+        "metric": "4086 likes"
+      },
+      {
+        "userId": "u_luan",
+        "xp": 75960,
+        "delta": "-9",
+        "metric": "3537 likes"
+      },
+      {
+        "userId": "u_arben",
+        "xp": 67680,
+        "delta": "+48",
+        "metric": "2988 likes"
+      },
+      {
+        "userId": "u_luca",
+        "xp": 50760,
+        "delta": "-23",
+        "metric": "2439 likes"
+      }
+    ]
+  },
+  "teachers": {
+    "Weekly": [
+      {
+        "userId": "u_sara",
+        "xp": 4200,
+        "delta": "+120",
+        "metric": "4.9★"
+      },
+      {
+        "userId": "u_maria",
+        "xp": 3970,
+        "delta": "-7",
+        "metric": "4.9★"
+      },
+      {
+        "userId": "u_alex",
+        "xp": 3740,
+        "delta": "+102",
+        "metric": "4.9★"
+      },
+      {
+        "userId": "u_maya",
+        "xp": 3270,
+        "delta": "-21",
+        "metric": "4.9★"
+      },
+      {
+        "userId": "u_denisa",
+        "xp": 3040,
+        "delta": "+84",
+        "metric": "4.9★"
+      },
+      {
+        "userId": "u_kejsi",
+        "xp": 2810,
+        "delta": "-35",
+        "metric": "4.9★"
+      }
+    ],
+    "Monthly": [
+      {
+        "userId": "u_sara",
+        "xp": 17640,
+        "delta": "+120",
+        "metric": "4.9★"
+      },
+      {
+        "userId": "u_maria",
+        "xp": 16674,
+        "delta": "-7",
+        "metric": "4.9★"
+      },
+      {
+        "userId": "u_alex",
+        "xp": 15708,
+        "delta": "+102",
+        "metric": "4.9★"
+      },
+      {
+        "userId": "u_maya",
+        "xp": 13734,
+        "delta": "-21",
+        "metric": "4.9★"
+      },
+      {
+        "userId": "u_denisa",
+        "xp": 12768,
+        "delta": "+84",
+        "metric": "4.9★"
+      },
+      {
+        "userId": "u_kejsi",
+        "xp": 11802,
+        "delta": "-35",
+        "metric": "4.9★"
+      }
+    ],
+    "All time": [
+      {
+        "userId": "u_sara",
+        "xp": 151200,
+        "delta": "+120",
+        "metric": "4.9★"
+      },
+      {
+        "userId": "u_maria",
+        "xp": 142920,
+        "delta": "-7",
+        "metric": "4.9★"
+      },
+      {
+        "userId": "u_alex",
+        "xp": 134640,
+        "delta": "+102",
+        "metric": "4.9★"
+      },
+      {
+        "userId": "u_maya",
+        "xp": 117720,
+        "delta": "-21",
+        "metric": "4.9★"
+      },
+      {
+        "userId": "u_denisa",
+        "xp": 109440,
+        "delta": "+84",
+        "metric": "4.9★"
+      },
+      {
+        "userId": "u_kejsi",
+        "xp": 101160,
+        "delta": "-35",
+        "metric": "4.9★"
+      }
+    ]
+  }
+}

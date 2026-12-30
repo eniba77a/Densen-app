@@ -1,0 +1,91 @@
+[
+  {
+    "id": "ach1",
+    "icon": "🎬",
+    "name": "First Class",
+    "desc": "Complete your first class",
+    "unlocked": true
+  },
+  {
+    "id": "ach2",
+    "icon": "📹",
+    "name": "First Video",
+    "desc": "Post your first dance video",
+    "unlocked": true
+  },
+  {
+    "id": "ach3",
+    "icon": "❤️",
+    "name": "100 Likes",
+    "desc": "Receive 100 likes total",
+    "unlocked": true
+  },
+  {
+    "id": "ach4",
+    "icon": "🔥",
+    "name": "7 Day Streak",
+    "desc": "Practice 7 days in a row",
+    "unlocked": true
+  },
+  {
+    "id": "ach5",
+    "icon": "⚡",
+    "name": "30 Day Streak",
+    "desc": "Practice 30 days in a row",
+    "unlocked": false,
+    "progress": 60
+  },
+  {
+    "id": "ach6",
+    "icon": "🏆",
+    "name": "First Challenge",
+    "desc": "Join your first challenge",
+    "unlocked": true
+  },
+  {
+    "id": "ach7",
+    "icon": "👑",
+    "name": "Challenge Winner",
+    "desc": "Win any weekly challenge",
+    "unlocked": false,
+    "progress": 45
+  },
+  {
+    "id": "ach8",
+    "icon": "🎓",
+    "name": "10 Classes Completed",
+    "desc": "Complete 10 classes",
+    "unlocked": true
+  },
+  {
+    "id": "ach9",
+    "icon": "💎",
+    "name": "50 Classes Completed",
+    "desc": "Complete 50 classes",
+    "unlocked": false,
+    "progress": 38
+  },
+  {
+    "id": "ach10",
+    "icon": "🌟",
+    "name": "100 Followers",
+    "desc": "Reach 100 followers",
+    "unlocked": false,
+    "progress": 92
+  },
+  {
+    "id": "ach11",
+    "icon": "🤝",
+    "name": "First Duet",
+    "desc": "Post your first duet",
+    "unlocked": true
+  },
+  {
+    "id": "ach12",
+    "icon": "🥇",
+    "name": "Leaderboard Top 10",
+    "desc": "Reach a leaderboard top 10",
+    "unlocked": false,
+    "progress": 74
+  }
+]

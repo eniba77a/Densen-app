@@ -1,0 +1,151 @@
+[
+  {
+    "id": "ch1",
+    "title": "Densen Weekly Challenge",
+    "desc": "Each week a new 8-count combination drops. Learn it, film your version, and the community votes. Winners get featured across Densen.",
+    "cover": "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=640&q=75&auto=format&fit=crop",
+    "style": "Hip Hop",
+    "deadline": "Sun, Sep 20",
+    "daysLeft": 3,
+    "participants": 4218,
+    "status": "active",
+    "tutorialCourseId": "c_hiphop1",
+    "featuredChoreoBy": "u_sara",
+    "prizes": [
+      "Featured on Densen home",
+      "1 month Densen Pro",
+      "DenFest wildcard"
+    ],
+    "entries": [
+      {
+        "userId": "u_jona",
+        "postId": "p2",
+        "votes": 1840
+      },
+      {
+        "userId": "u_luan",
+        "postId": "p7",
+        "votes": 1290
+      },
+      {
+        "userId": "u_kejsi",
+        "postId": "p5",
+        "votes": 980
+      },
+      {
+        "userId": "u_elsa",
+        "postId": "p8",
+        "votes": 740
+      }
+    ]
+  },
+  {
+    "id": "ch2",
+    "title": "30 Day Hip Hop Challenge",
+    "desc": "One drill a day for 30 days. Foundations to full combos. The most consistent dancers unlock the 'Disciplined' badge.",
+    "cover": "https://images.unsplash.com/photo-1535525153412-5a42439a210d?w=640&q=75&auto=format&fit=crop",
+    "style": "Hip Hop",
+    "deadline": "Oct 15",
+    "daysLeft": 28,
+    "participants": 12800,
+    "status": "active",
+    "tutorialCourseId": "c_hiphop1",
+    "featuredChoreoBy": "u_alex",
+    "prizes": [
+      "Disciplined badge",
+      "Featured on leaderboard"
+    ],
+    "entries": [
+      {
+        "userId": "u_luca",
+        "postId": "p4",
+        "votes": 2210
+      },
+      {
+        "userId": "u_noa",
+        "postId": "p6",
+        "votes": 1650
+      },
+      {
+        "userId": "u_arben",
+        "postId": "p4",
+        "votes": 640
+      }
+    ]
+  },
+  {
+    "id": "ch3",
+    "title": "Learn This Combination",
+    "desc": "Maria's floorwork phrase, taught step by step. Submit your interpretation — musicality over perfection.",
+    "cover": "https://images.unsplash.com/photo-1518609878373-06d740f60d8b?w=640&q=75&auto=format&fit=crop",
+    "style": "Contemporary",
+    "deadline": "Sep 30",
+    "daysLeft": 13,
+    "participants": 1870,
+    "status": "active",
+    "tutorialCourseId": "c_contemp1",
+    "featuredChoreoBy": "u_maria",
+    "prizes": [
+      "Masterclass invite",
+      "Golden Hour team audition"
+    ],
+    "entries": [
+      {
+        "userId": "u_elsa",
+        "postId": "p8",
+        "votes": 1420
+      },
+      {
+        "userId": "u_kejsi",
+        "postId": "p5",
+        "votes": 890
+      }
+    ]
+  },
+  {
+    "id": "ch4",
+    "title": "DenFest Challenge",
+    "desc": "The official warm-up for DenFest '26. Winners open the main stage battle. All styles welcome.",
+    "cover": "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=640&q=75&auto=format&fit=crop",
+    "style": "Commercial",
+    "deadline": "Nov 1",
+    "daysLeft": 45,
+    "participants": 6400,
+    "status": "upcoming",
+    "tutorialCourseId": "c_commercial1",
+    "featuredChoreoBy": "u_maya",
+    "prizes": [
+      "Open DenFest main stage",
+      "Film a Densen masterclass"
+    ],
+    "entries": []
+  },
+  {
+    "id": "ch5",
+    "title": "Latin Fire: Salsa Shines",
+    "desc": "Show your best 20-second salsa shines. Ended — congratulations to Luca!",
+    "cover": "https://images.unsplash.com/photo-1543487945-139a97f387d5?w=640&q=75&auto=format&fit=crop",
+    "style": "Latin",
+    "deadline": "Aug 31",
+    "daysLeft": 0,
+    "participants": 3120,
+    "status": "ended",
+    "tutorialCourseId": "c_latin1",
+    "featuredChoreoBy": "u_denisa",
+    "prizes": [
+      "Featured on Densen home"
+    ],
+    "entries": [
+      {
+        "userId": "u_luca",
+        "postId": "p4",
+        "votes": 4210
+      },
+      {
+        "userId": "u_denisa",
+        "postId": "p4",
+        "votes": 2100
+      }
+    ]
+  }
+]

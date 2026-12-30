@@ -1,0 +1,206 @@
+{
+  "users": [
+    {
+      "id": "u_sara",
+      "name": "Sara Krasniqi",
+      "username": "sara.moves",
+      "avatar": "https://i.pravatar.cc/144?u=densen-sara-k",
+      "bio": "Hip Hop & Commercial 🔥 | Choreographer | Tirana → Berlin\nBookings: sara@densen.app",
+      "styles": [
+        "Hip Hop",
+        "Commercial"
+      ],
+      "location": "Berlin, DE",
+      "followers": 128400,
+      "following": 312,
+      "likes": 2100000,
+      "verified": true,
+      "teacher": true
+    },
+    {
+      "id": "u_alex",
+      "name": "Alex Duran",
+      "username": "alexdrills",
+      "avatar": "https://i.pravatar.cc/144?u=densen-alex-d",
+      "bio": "B-boy. Footwork over everything. Teaching the foundations the right way.",
+      "styles": [
+        "Hip Hop",
+        "Breaking"
+      ],
+      "location": "Barcelona, ES",
+      "followers": 64200,
+      "following": 208,
+      "likes": 890000,
+      "teacher": true
+    },
+    {
+      "id": "u_maria",
+      "name": "Maria Efthymiou",
+      "username": "maria.contemporary",
+      "avatar": "https://i.pravatar.cc/144?u=densen-maria-e",
+      "bio": "Contemporary dancer & teacher. Movement is a language — let's speak it.",
+      "styles": [
+        "Contemporary",
+        "Jazz"
+      ],
+      "location": "Athens, GR",
+      "followers": 45800,
+      "following": 190,
+      "likes": 610000,
+      "verified": true,
+      "teacher": true
+    },
+    {
+      "id": "u_denisa",
+      "name": "Denisa Hoxha",
+      "username": "denisa",
+      "avatar": "https://i.pravatar.cc/144?u=densen-denis-densen",
+      "bio": "Latin soul 💃 Salsa • Bacha• Cha-cha. Prishtinë",
+      "styles": [
+        "Latin"
+      ],
+      "location": "Prishtinë, XK",
+      "followers": 23100,
+      "following": 340,
+      "likes": 318000,
+      "teacher": true
+    },
+    {
+      "id": "u_jona",
+      "name": "Jona Marku",
+      "username": "jona.m",
+      "avatar": "https://i.pravatar.cc/144?u=densen-jona-m",
+      "bio": "15 🎓 Densen Academy student | Commercial & Hip Hop | challenge addict",
+      "styles": [
+        "Commercial",
+        "Hip Hop"
+      ],
+      "location": "Tirana, AL",
+      "followers": 4120,
+      "following": 512,
+      "likes": 38400,
+      "minor": true,
+      "teamId": "t_urban"
+    },
+    {
+      "id": "u_kejsi",
+      "name": "Kejsi Tola",
+      "username": "kejsi.dances",
+      "avatar": "https://i.pravatar.cc/144?u=densen-kejsi-t",
+      "bio": "Jazz hands, real feelings. Adjudicator at DenFest '25.",
+      "styles": [
+        "Jazz"
+      ],
+      "location": "Tirana, AL",
+      "followers": 18700,
+      "following": 230,
+      "likes": 240000,
+      "teacher": true
+    },
+    {
+      "id": "u_luan",
+      "name": "Luan Berisha",
+      "username": "luan.hoops",
+      "avatar": "https://i.pravatar.cc/144?u=densen-luan-b",
+      "bio": "Street styles historian. Popping since 2009.",
+      "styles": [
+        "Hip Hop"
+      ],
+      "followers": 9840,
+      "following": 120,
+      "likes": 120000,
+      "teamId": "t_golden"
+    },
+    {
+      "id": "u_elsa",
+      "name": "Elsa Haderi",
+      "username": "elsaflex",
+      "avatar": "https://i.pravatar.cc/144?u=densen-elsa-h",
+      "bio": "Contemporary • floorwork lover • cat mom 🐈",
+      "styles": [
+        "Contemporary"
+      ],
+      "location": "Shkodër, AL",
+      "followers": 7740,
+      "following": 301,
+      "likes": 88400,
+      "teamId": "t_motion"
+    },
+    {
+      "id": "u_arben",
+      "name": "Arben Kola",
+      "username": "arbenbaila",
+      "avatar": "https://i.pravatar.cc/144?u=densen-arben-k",
+      "bio": "Salsa On1. If it's not musical, it's just steps.",
+      "styles": [
+        "Latin"
+      ],
+      "followers": 5320,
+      "following": 187,
+      "likes": 61200
+    },
+    {
+      "id": "u_noa",
+      "name": "Noa Rama",
+      "username": "noarocks",
+      "avatar": "https://i.pravatar.cc/144?u=densen-noa-r",
+      "bio": "12 ✨ Kids Hip Hop | future champion",
+      "styles": [
+        "Hip Hop",
+        "Kids"
+      ],
+      "followers": 2310,
+      "following": 98,
+      "likes": 21400,
+      "minor": true,
+      "teamId": "t_urban"
+    },
+    {
+      "id": "u_maya",
+      "name": "Maya Santos",
+      "username": "mayamoves",
+      "avatar": "https://i.pravatar.cc/144?u=densen-maya-s",
+      "bio": "Commercial • heels • saudade",
+      "styles": [
+        "Commercial"
+      ],
+      "location": "Lisbon, PT",
+      "followers": 33900,
+      "following": 410,
+      "likes": 540000,
+      "verified": true,
+      "teacher": true
+    },
+    {
+      "id": "u_luca",
+      "name": "Luca Vitale",
+      "username": "lucav",
+      "avatar": "https://i.pravatar.cc/144?u=densen-luca-v",
+      "bio": "All-styles competitor. Battle me at DenFest.",
+      "styles": [
+        "Hip Hop",
+        "Latin"
+      ],
+      "location": "Milan, IT",
+      "followers": 15200,
+      "following": 260,
+      "likes": 210000
+    }
+  ],
+  "me": {
+    "id": "me",
+    "name": "Bledi Gashi",
+    "username": "bledi.dances",
+    "avatar": "https://i.pravatar.cc/144?u=densen-me",
+    "bio": "Learning something new every day 💛 Hip Hop & Commercial. Densen since day one.",
+    "styles": [
+      "Hip Hop",
+      "Commercial"
+    ],
+    "location": "Tirana, AL",
+    "followers": 1240,
+    "following": 348,
+    "likes": 18900,
+    "teamId": "t_urban"
+  }
+}

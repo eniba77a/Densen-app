@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "playbackSpeeds": [
+    0.25,
+    0.5,
+    0.75,
+    1
+  ],
+  "defaultSpeed": 1,
+  "learnCategories": [
+    "Beginner",
+    "Hip-Hop",
+    "Commercial",
+    "Contemporary",
+    "Jazz",
+    "Latin",
+    "Kids",
+    "Teens",
+    "Advanced",
+    "Professional"
+  ],
+  "contentTypes": [
+    "move",
+    "combo",
+    "choreography",
+    "class",
+    "course",
+    "lesson"
+  ],
+  "contentTypeMeta": {
+    "move": {
+      "icon": "🦶"
+    },
+    "combo": {
+      "icon": "🧩"
+    },
+    "choreography": {
+      "icon": "✨"
+    },
+    "class": {
+      "icon": "🎓"
+    },
+    "course": {
+      "icon": "📚"
+    },
+    "lesson": {
+      "icon": "▶️"
+    }
+  },
+  "classPricing": {
+    "c_commercial1": {
+      "accessModel": "paid_credits",
+      "priceCents": 800,
+      "creditPrice": 80
+    },
+    "c_contemp1": {
+      "accessModel": "paid_credits",
+      "priceCents": 800,
+      "creditPrice": 80
+    },
+    "c_adv1": {
+      "accessModel": "paid",
+      "priceCents": 1200,
+      "creditPrice": 0
+    },
+    "c_jazz1": {
+      "accessModel": "credits",
+      "priceCents": 0,
+      "creditPrice": 60
+    },
+    "c_latin1": {
+      "accessModel": "paid_credits",
+      "priceCents": 200,
+      "creditPrice": 20
+    },
+    "c_hiphop1": {
+      "accessModel": "free",
+      "priceCents": 0,
+      "creditPrice": 0
+    },
+    "c_begin1": {
+      "accessModel": "free",
+      "priceCents": 0,
+      "creditPrice": 0
+    },
+    "c_kids1": {
+      "accessModel": "free",
+      "priceCents": 0,
+      "creditPrice": 0
+    }
+  },
+  "freeTrackIds": [
+    "c_begin1",
+    "c_hiphop1",
+    "c_kids1"
+  ],
+  "freeTrack": [
+    {
+      "id": "f1",
+      "labelKey": "learn.free.groove",
+      "contentType": "move",
+      "courseId": "c_begin1",
+      "minutes": 10
+    },
+    {
+      "id": "f2",
+      "labelKey": "learn.free.footwork",
+      "contentType": "move",
+      "courseId": "c_begin1",
+      "minutes": 12
+    },
+    {
+      "id": "f3",
+      "labelKey": "learn.free.isolation",
+      "contentType": "move",
+      "courseId": "c_hiphop1",
+      "minutes": 14
+    },
+    {
+      "id": "f4",
+      "labelKey": "learn.free.musicality",
+      "contentType": "combo",
+      "courseId": "c_hiphop1",
+      "minutes": 16
+    },
+    {
+      "id": "f5",
+      "labelKey": "learn.free.combo",
+      "contentType": "course",
+      "courseId": "c_begin1",
+      "minutes": 14
+    },
+    {
+      "id": "f6",
+      "labelKey": "learn.free.choreo",
+      "contentType": "choreography",
+      "courseId": "c_hiphop1",
+      "minutes": 18
+    }
+  ]
+}

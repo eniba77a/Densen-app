@@ -1,0 +1,87 @@
+[
+  {
+    "id": "t_urban",
+    "name": "Urban Pulse",
+    "logo": "https://i.pravatar.cc/144?u=densen-team-urban",
+    "cover": "https://images.unsplash.com/photo-1571330735066-03aaa9429d89?w=640&q=75&auto=format&fit=crop",
+    "styles": [
+      "Hip Hop",
+      "Commercial"
+    ],
+    "members": [
+      "u_jona",
+      "u_noa",
+      "me",
+      "u_luan"
+    ],
+    "foundedBy": "u_sara",
+    "city": "Tirana, AL",
+    "about": "Tirana's youth collective. We train Tuesdays, we post Fridays, we win Saturdays.",
+    "achievements": [
+      "DenFest Battle '25 — Finalists",
+      "30-Day Challenge — Most Consistent Team"
+    ]
+  },
+  {
+    "id": "t_golden",
+    "name": "Golden Hour",
+    "logo": "https://i.pravatar.cc/144?u=densen-team-gold",
+    "cover": "https://images.unsplash.com/photo-1508700929628-666bc8bd84ea?w=640&q=75&auto=format&fit=crop",
+    "styles": [
+      "Contemporary",
+      "Jazz"
+    ],
+    "members": [
+      "u_maria",
+      "u_elsa",
+      "u_kejsi"
+    ],
+    "foundedBy": "u_maria",
+    "city": "Athens, GR",
+    "about": "Contemporary crew focused on storytelling and stage craft.",
+    "achievements": [
+      "Best Group Piece — Athens Dance Week"
+    ]
+  },
+  {
+    "id": "t_motion",
+    "name": "Motion Labs",
+    "logo": "https://i.pravatar.cc/144?u=densen-team-motion",
+    "cover": "https://images.unsplash.com/photo-1550684848-fac1c5b4e853?w=640&q=75&auto=format&fit=crop",
+    "styles": [
+      "Commercial",
+      "Contemporary"
+    ],
+    "members": [
+      "u_maya",
+      "u_elsa",
+      "u_luca"
+    ],
+    "foundedBy": "u_maya",
+    "city": "Lisbon, PT",
+    "about": "Lab-style team. We experiment, we film, we share.",
+    "achievements": [
+      "1M views on 'Saudade' piece"
+    ]
+  },
+  {
+    "id": "t_street",
+    "name": "Street Theory",
+    "logo": "https://i.pravatar.cc/144?u=densen-team-street",
+    "cover": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=640&q=75&auto=format&fit=crop",
+    "styles": [
+      "Hip Hop"
+    ],
+    "members": [
+      "u_alex",
+      "u_luan",
+      "u_luca"
+    ],
+    "foundedBy": "u_alex",
+    "city": "Barcelona, ES",
+    "about": "Foundations, history, cyphers. Street styles done properly.",
+    "achievements": [
+      "BBB Battle '24 — Crew Winners"
+    ]
+  }
+]

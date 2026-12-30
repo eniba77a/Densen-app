@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "generator": "scripts/export-godot.ts",
+  "source": "Densen Academy app — src/data, src/i18n.ts, src/lib",
+  "engine": "godot-4",
+  "files": [
+    "manifest.json",
+    "users.json",
+    "teams.json",
+    "audio.json",
+    "courses.json",
+    "posts.json",
+    "challenges.json",
+    "events.json",
+    "live_classes.json",
+    "achievements.json",
+    "hashtags.json",
+    "leaderboards.json",
+    "i18n.json",
+    "rules.json",
+    "media.json",
+    "progress.json"
+  ]
+}
